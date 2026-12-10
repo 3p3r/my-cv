@@ -31,7 +31,7 @@ cv:
           - Designed four all-in-one configurations that keep every classifier resident on one device at once (about 50 ms per light text request), plus a describe-then-judge image route built on Qwen2-VL-2B.
           - Built an INT8 exfiltration detector that runs inside the Linux kernel through eBPF (about 4 µs per step), bit-identical across NumPy, C and eBPF.
           - Patched HailoRT (C++) so loaded models no longer keep a host copy, cutting host memory by up to 12x (2.4 GB to 0.2 GB) for Raspberry Pi-class hosts.
-          - Directed a team of AI coding agents (Claude Code) across a three-machine fleet (RTX 3090, Strix Halo mini PC, accelerator host): set the evaluation gates, data rules and ship criteria, and reviewed every result.
+          - 'Directed a team of AI coding agents (Claude Code) across a three-machine fleet (RTX 3090, Strix Halo mini PC, accelerator host): set the evaluation gates, data rules and ship criteria, and reviewed every result.'
       - company: Citibank, N.A.
         position: *Senior VP of AI/ML Engineering and RL Infrastructure*
         start_date: 2025

@@ -33,7 +33,7 @@ First-author researcher and patent holder with an M.Sc. in Signal Processing and
 
 - Patched HailoRT (C++) so loaded models no longer keep a host copy, cutting host memory by up to 12x (2.4 GB to 0.2 GB) for Raspberry Pi-class hosts.
 
-- Ran training, compilation and on-device benchmarking across a fleet of an RTX 3090 (CUDA), a Strix Halo mini PC (ROCm) and the accelerator host, with attempt ledgers and validation-only model selection.
+- Directed a team of AI coding agents (Claude Code) across a three-machine fleet (RTX 3090, Strix Halo mini PC, accelerator host): set the evaluation gates, data rules and ship criteria, and reviewed every result.
 
 
 
@@ -305,9 +305,9 @@ Implementation of Microsoft Research's SoundWave technique for motion tracking f
 - AWS Certified Developer Associate (2019) - Verification 02514XVKMJBQQ2WS
 
 # Skills
-**Primary Languages:** ANSI C / C++, JavaScript, TypeScript, Rust
+**Primary Languages:** ANSI C / C++, Python, JavaScript, TypeScript, Rust
 
-**Other Languages:** Python, PHP, GLSL, HLSL, Cg, C#, Shell, Matlab
+**Other Languages:** PHP, GLSL, HLSL, Cg, C#, Shell, Matlab
 
 **Tooling & Libraries:** Unity3D, UE4, ASP.NET, React, React Native, Expo SDK, CUDA, MQTT, RabbitMQ, WebSockets, OpenGL, GStreamer, FFmpeg, DroneCI, CircleCI, Jenkins, Git, GitHub
 
